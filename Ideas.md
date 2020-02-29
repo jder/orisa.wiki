@@ -42,4 +42,5 @@
   * Make first-class Space/Zone/whatever object which will be per-kind right now with object executors & lua host & Arbiter.
     * Can then remove object executor cache because these will be single-threaded and single-type. Can split at space level more finely later if desired.
     * Though this removes the ability to do a super calls cross-space since state is isolated. Maybe ok for now and can fix later.
+- moonscript?
 
