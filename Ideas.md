@@ -44,4 +44,4 @@
     * Though this removes the ability to do a super calls cross-space since state is isolated. Maybe ok for now and can fix later.
 - moonscript?
 - allow objects (including users) to be "placed" in a room such that there is a small description attached to their presence, like a persistent emote
-
+- way to get all objects of a particular kind (e.g. all users) so we can write server-wide commands: /who, /shout, /tell, etc.
