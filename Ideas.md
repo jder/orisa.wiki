@@ -43,4 +43,5 @@
     * Can then remove object executor cache because these will be single-threaded and single-type. Can split at space level more finely later if desired.
     * Though this removes the ability to do a super calls cross-space since state is isolated. Maybe ok for now and can fix later.
 - moonscript?
+- allow objects (including users) to be "placed" in a room such that there is a small description attached to their presence, like a persistent emote
 
