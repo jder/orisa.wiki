@@ -31,7 +31,6 @@
 - add special support for one-time creation message in Lua
 - Faster builds with [GitHub - denzp/cargo-wharf: Cacheable and efficient Docker images builder for Rust](https://github.com/denzp/cargo-wharf) already works. We just need to get docker-compose support working https://github.com/docker/compose/pull/6865
 - Maybe allow (pre-)computed side-effectless attrs or even queries? If they read state, attrs, etc but can’t write anything maybe this would be ok? Could make a special message named “query” which gets a reply but forbids any state changes. (Or other side effects? Other than messages?)
-- passwords, only allow editing of types in your space/username
 - capability model, isolated spaces
   * allow super calls which cross spaces, not just via code
 - Re-evaluate concurrency (Arbiter per space/kind? Throw it all out and single-thread? SyncArbiter is not gonna work.)
