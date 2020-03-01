@@ -21,7 +21,7 @@
 - Allow clicking on objects to either inspect them or put their name + number into the text field. Make parser handle that format for commands. Also click on options when disambiguating. 
 - Other github repos+pulling (`user.foo` means their repo, `user/live.foo` means local modules, can allow `user/other.foo` later for branches or whatever
 - Allow computed (+cached?) attrs via query?
-- debugging flags (user attrs?) for command parsing, message flow, etc. 
+- log messages for send()/query() 
 - Save state on a timer, with backups
 - Prevent infinite Lua loops and rollback
 - Tests (using faux?). Lua testing story (like inform?)
