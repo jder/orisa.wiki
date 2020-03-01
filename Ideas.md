@@ -45,3 +45,4 @@
 - allow objects (including users) to be "placed" in a room such that there is a small description attached to their presence, like a persistent emote
 - "mail"; some way to drop a message to someone that they'll get later, without just tracking them down and shouting at them while asleep?
 - /chown to transfer ownership of objects
+- open window in its own pane, similar to editing (should still be able to have help + edit panes open at the same time though)
