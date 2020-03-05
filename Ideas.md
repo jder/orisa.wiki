@@ -47,3 +47,8 @@
 - /chown to transfer ownership of objects
 - open help window in its own pane, similar to editing (should still be able to have help + edit panes open at the same time though).
 - changing object kinds
+- non-scroll-away HTML panes for a room for e.g. health bars or other HUD, maps, player portraits, background music
+- timestamps in messages
+- better verb parsing
+  - multi-word verbs
+  - ignore "the", "a" etc
