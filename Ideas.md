@@ -23,7 +23,6 @@
 - Other github repos+pulling (`user.foo` means their repo, `user/live.foo` means local modules, can allow `user/other.foo` later for branches or whatever. Maybe move live code to a repo, too?
 - Allow computed (+cached?) attrs via query?
 - log messages for send()/query() 
-- Save state on a timer, with backups
 - Prevent infinite Lua loops and rollback
 - Tests (using faux?). Lua testing story (like inform?)
 - Bottle worlds for experimentation or adventures?
