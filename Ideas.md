@@ -52,3 +52,6 @@
   - multi-word verbs
   - ignore "the", "a" etc
 - extend client protocol to allow bots and generally offloading of compute (e.g. for kinds or rooms) to external boxes. probably after real snapshot & MVCC support.
+- fix races/dropped-message issues
+  - timers can fire even after they're cancelled if you cancel while the timer-firing message is queued
+  - you can lose message that are queued when the server is taken down (including timer-firing messages, which are specially bad if the user is trying to loop every N seconds forever).
