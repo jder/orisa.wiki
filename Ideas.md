@@ -5,12 +5,9 @@
 - Subset of markdown for user text
 - Make panicking take down server instead of mysteriously hanging
 - Write down object ids in json file instead of relying on indexes 
-- Putting rooms inside your inventory and running “inventory” causes a panic
 - Logins 
 - Entryway (& users?) need a “created” message. 
 - Furniture, surfaces, chairs, looking while inside something
-- Make help links and make links to GitHub link to /edit system.whatever instead. 
-	- Then make clickable links for objects/rooms that run or show verbs 
 - Messages should be captured in code with args and types, checked by main.lua when message is dispatched
 - Think about FRP, data down, actions up, reducers, etc in the context of this world. How do we make doors work this way (check things, move, announce)?
 - Allow more complex logic about e.g. who can move what via queries to appropriate objects from rust. Same for user tells + html tells, etc. No more bouncing messages. (Capabilities fit into this nicely later as something those queries can check.)
@@ -19,6 +16,10 @@
 - On success and on failure messages? Basically ugly futures?
 - Immediate feedback/errors when you save invalid live code
 - Allow clicking on objects to either inspect them or put their name + number into the text field. Make parser handle that format for commands. Also click on options when disambiguating. 
+  - support x-message://?name=whatever&payload=json links which sends user a message with that payload. Or have it be a single message like c-click? Or x-say://?text=whatever. Think about who ensures these are safe. 
+  - Make help links and make links to GitHub link to /edit system.whatever instead. 
+  - Then make clickable links for objects/rooms that run or show verbs 
+  - Ideally make a full mobile-friendly chat-focused plus tapping UI work
 - Other github repos+pulling (`user.foo` means their repo, `user/live.foo` means local modules, can allow `user/other.foo` later for branches or whatever. Maybe move live code to a repo, too?
 - Allow computed (+cached?) attrs via query?
 - log messages for send()/query() 
@@ -26,7 +27,6 @@
 - Prevent infinite Lua loops and rollback
 - Tests (using faux?). Lua testing story (like inform?)
 - Bottle worlds for experimentation or adventures?
-- support x-message://?name=whatever&payload=json links which sends user a message with that payload. Or have it be a single message like c-click? Or x-say://?text=whatever. Think about who ensures these are safe. 
 - Special UI message to revert your type to `system/user` or clear our that space. 
 - add special support for one-time creation message in Lua
 - Faster builds with [GitHub - denzp/cargo-wharf: Cacheable and efficient Docker images builder for Rust](https://github.com/denzp/cargo-wharf) already works. We just need to get docker-compose support working https://github.com/docker/compose/pull/6865
