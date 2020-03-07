@@ -15,7 +15,7 @@
 - Think about FRP, data down, actions up, reducers, etc in the context of this world. How do we make doors work this way (check things, move, announce)?
 - Allow more complex logic about e.g. who can move what via queries to appropriate objects from rust. Same for user tells + html tells, etc. No more bouncing messages. (Capabilities fit into this nicely later as something those queries can check.)
 	- Plus raising & capturing & reporting these errors more easily than having to “tell” everywhere.
-- Remove uses of orisa.current_user to mean “acting user” in commands/utils since sometimes original messages will end up triggering commands in other users. (Maybe connected to the capturing of errors above with some kind of “current command” or more general “thread local” storage and exceptions or replies.)
+- Remove uses of orisa.original_user to mean “acting user” in commands/utils since sometimes original messages will end up triggering commands in other users. (Maybe connected to the capturing of errors above with some kind of “current command” or more general “thread local” storage and exceptions or replies.)
 - On success and on failure messages? Basically ugly futures?
 - Immediate feedback/errors when you save invalid live code
 - Allow clicking on objects to either inspect them or put their name + number into the text field. Make parser handle that format for commands. Also click on options when disambiguating. 
