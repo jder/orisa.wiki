@@ -19,7 +19,7 @@
 - On success and on failure messages? Basically ugly futures?
 - Immediate feedback/errors when you save invalid live code
 - Allow clicking on objects to either inspect them or put their name + number into the text field. Make parser handle that format for commands. Also click on options when disambiguating. 
-- Other github repos+pulling (`user.foo` means their repo, `user/live.foo` means local modules, can allow `user/other.foo` later for branches or whatever
+- Other github repos+pulling (`user.foo` means their repo, `user/live.foo` means local modules, can allow `user/other.foo` later for branches or whatever. Maybe move live code to a repo, too?
 - Allow computed (+cached?) attrs via query?
 - log messages for send()/query() 
 - Save state on a timer, with backups
@@ -52,3 +52,4 @@
 - better verb parsing
   - multi-word verbs
   - ignore "the", "a" etc
+- extend client protocol to allow bots and generally offloading of compute (e.g. for kinds or rooms) to external boxes. probably after real snapshot & MVCC support.
